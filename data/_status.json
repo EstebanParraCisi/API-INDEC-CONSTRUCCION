@@ -1,10 +1,10 @@
 {
-  "generado": "2026-11-20T19:33:58.200Z",
+  "generado": "2026-11-23T23:18:35.242Z",
   "fuentes": {
     "seriesTiempo": {
       "ok": true,
-      "ultimaCorrida": "2026-11-20T19:33:58.200Z",
-      "ultimaCorridaOk": "2026-11-20T19:33:58.200Z",
+      "ultimaCorrida": "2026-11-23T23:18:35.242Z",
+      "ultimaCorridaOk": "2026-11-23T23:18:35.242Z",
       "series": [
         "isac_general",
         "isac_desest",
@@ -26,7 +26,7 @@
     "indec": {
       "ok": false,
       "error": "Falta la variable de entorno INDEC_API_TOKEN (token de la API del INDEC).",
-      "ultimaCorrida": "2026-11-20T19:33:58.200Z",
+      "ultimaCorrida": "2026-11-23T23:18:35.242Z",
       "ultimaCorridaOk": "2026-11-10T17:44:12.905Z",
       "series": [
         "icc_general",
@@ -69,8 +69,8 @@
     },
     "bcra": {
       "ok": true,
-      "ultimaCorrida": "2026-11-20T19:33:58.200Z",
-      "ultimaCorridaOk": "2026-11-20T19:33:58.200Z",
+      "ultimaCorrida": "2026-11-23T23:18:35.242Z",
+      "ultimaCorridaOk": "2026-11-23T23:18:35.242Z",
       "series": [
         "dolar_mayorista",
         "dolar_mayorista_diario",
@@ -86,8 +86,8 @@
     },
     "manual": {
       "ok": true,
-      "ultimaCorrida": "2026-11-20T19:33:58.200Z",
-      "ultimaCorridaOk": "2026-11-20T19:33:58.200Z",
+      "ultimaCorrida": "2026-11-23T23:18:35.242Z",
+      "ultimaCorridaOk": "2026-11-23T23:18:35.242Z",
       "series": [
         "despachos_cemento",
         "construya_indice",
