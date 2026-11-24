@@ -6,7 +6,7 @@
  "naturaleza": "nivel",
  "fuente": "BCRA",
  "fuenteUrl": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp",
- "actualizado": "2026-11-23T23:18:44.224Z",
+ "actualizado": "2026-11-24T21:52:36.754Z",
  "ultimoPeriodo": "2026-11",
  "datos": [
   {
@@ -147,8 +147,8 @@
   },
   {
    "periodo": "2026-11",
-   "valor": 2192.3673913043476,
-   "obs": "Mes en curso: promedio parcial de 23 días hasta el 2026-11-23"
+   "valor": 2192.9679166666665,
+   "obs": "Mes en curso: promedio parcial de 24 días hasta el 2026-11-24"
   }
  ]
 }
