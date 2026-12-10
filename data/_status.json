@@ -1,11 +1,10 @@
 {
-  "generado": "2026-12-08T23:00:23.084Z",
+  "generado": "2026-12-10T02:18:10.477Z",
   "fuentes": {
     "seriesTiempo": {
-      "ok": false,
-      "error": "HTTP 521 en https://apis.datos.gob.ar/series/api/series/?ids=33.2_ISAC_NIVELRAL_0_M_18_63,33.2_ISAC_SIN_EDAD_0_M_23_56,33.4_ISAC_CEMENAND_0_0_21_24,33.3_ISAC_HORMIADO_0_0_2…: {\"type\":\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-521/\",\"title\":\"Error 521: Web server is down\",\"status\":521,\"detail\":\"Cloudflare attempt",
-      "ultimaCorrida": "2026-12-08T23:00:23.084Z",
-      "ultimaCorridaOk": "2026-12-04T20:15:44.615Z",
+      "ok": true,
+      "ultimaCorrida": "2026-12-10T02:18:10.477Z",
+      "ultimaCorridaOk": "2026-12-10T02:18:10.477Z",
       "series": [
         "isac_general",
         "isac_desest",
@@ -27,7 +26,7 @@
     "indec": {
       "ok": false,
       "error": "Falta la variable de entorno INDEC_API_TOKEN (token de la API del INDEC).",
-      "ultimaCorrida": "2026-12-08T23:00:23.084Z",
+      "ultimaCorrida": "2026-12-10T02:18:10.477Z",
       "ultimaCorridaOk": "2026-11-10T17:44:12.905Z",
       "series": [
         "icc_general",
@@ -70,8 +69,8 @@
     },
     "bcra": {
       "ok": true,
-      "ultimaCorrida": "2026-12-08T23:00:23.084Z",
-      "ultimaCorridaOk": "2026-12-08T23:00:23.084Z",
+      "ultimaCorrida": "2026-12-10T02:18:10.477Z",
+      "ultimaCorridaOk": "2026-12-10T02:18:10.477Z",
       "series": [
         "dolar_mayorista",
         "dolar_mayorista_diario",
@@ -87,8 +86,8 @@
     },
     "manual": {
       "ok": true,
-      "ultimaCorrida": "2026-12-08T23:00:23.084Z",
-      "ultimaCorridaOk": "2026-12-08T23:00:23.084Z",
+      "ultimaCorrida": "2026-12-10T02:18:10.477Z",
+      "ultimaCorridaOk": "2026-12-10T02:18:10.477Z",
       "series": [
         "despachos_cemento",
         "construya_indice",
