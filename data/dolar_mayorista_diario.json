@@ -6,8 +6,8 @@
  "naturaleza": "nivel",
  "fuente": "BCRA",
  "fuenteUrl": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp",
- "actualizado": "2026-12-10T02:22:46.963Z",
- "ultimoPeriodo": "2026-12-09",
+ "actualizado": "2026-12-11T05:12:12.305Z",
+ "ultimoPeriodo": "2026-12-10",
  "datos": [
   {
    "periodo": "2024-01-02",
@@ -2844,6 +2844,10 @@
   {
    "periodo": "2026-12-09",
    "valor": 1624.4364
+  },
+  {
+   "periodo": "2026-12-10",
+   "valor": 1628.0915
   }
  ]
 }
