@@ -1,11 +1,10 @@
 {
-  "generado": "2026-12-16T20:43:48.225Z",
+  "generado": "2026-12-17T17:36:04.518Z",
   "fuentes": {
     "seriesTiempo": {
-      "ok": false,
-      "error": "HTTP 403 en https://apis.datos.gob.ar/series/api/series/?ids=33.2_ISAC_NIVELRAL_0_M_18_63,33.2_ISAC_SIN_EDAD_0_M_23_56,33.4_ISAC_CEMENAND_0_0_21_24,33.3_ISAC_HORMIADO_0_0_2…: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam",
-      "ultimaCorrida": "2026-12-16T20:43:48.225Z",
-      "ultimaCorridaOk": "2026-12-16T05:31:30.130Z",
+      "ok": true,
+      "ultimaCorrida": "2026-12-17T17:36:04.518Z",
+      "ultimaCorridaOk": "2026-12-17T17:36:04.518Z",
       "series": [
         "isac_general",
         "isac_desest",
@@ -27,7 +26,7 @@
     "indec": {
       "ok": false,
       "error": "Falta la variable de entorno INDEC_API_TOKEN (token de la API del INDEC).",
-      "ultimaCorrida": "2026-12-16T20:43:48.225Z",
+      "ultimaCorrida": "2026-12-17T17:36:04.518Z",
       "ultimaCorridaOk": "2026-11-10T17:44:12.905Z",
       "series": [
         "icc_general",
@@ -70,8 +69,8 @@
     },
     "bcra": {
       "ok": true,
-      "ultimaCorrida": "2026-12-16T20:43:48.225Z",
-      "ultimaCorridaOk": "2026-12-16T20:43:48.225Z",
+      "ultimaCorrida": "2026-12-17T17:36:04.518Z",
+      "ultimaCorridaOk": "2026-12-17T17:36:04.518Z",
       "series": [
         "dolar_mayorista",
         "dolar_mayorista_diario",
@@ -87,8 +86,8 @@
     },
     "manual": {
       "ok": true,
-      "ultimaCorrida": "2026-12-16T20:43:48.225Z",
-      "ultimaCorridaOk": "2026-12-16T20:43:48.225Z",
+      "ultimaCorrida": "2026-12-17T17:36:04.518Z",
+      "ultimaCorridaOk": "2026-12-17T17:36:04.518Z",
       "series": [
         "despachos_cemento",
         "construya_indice",
